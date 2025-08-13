@@ -1,0 +1,21 @@
+/* style.css - simple custom styles for the project */
+body {
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+  min-height: 100vh;
+}
+
+.card-avatar {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 4px solid rgba(0,0,0,0.04);
+}
+
+.repo-list { max-height: 260px; overflow:auto; }
+
+.small-muted { color: #6c757d; }
+
+@media (max-width: 576px) {
+  .card-avatar { width: 110px; height: 110px; }
+}
